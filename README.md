@@ -39,14 +39,14 @@ My professional focus is strengthening organizational security, managing enterpr
 MBA Cybersecurity Risk Management coursework,
 research, business case studies, and projects.
 
-Status: Portfolio under development.
+Status: Portfolio under active development. Selected graduate coursework, cybersecurity risk assessments, research, and strategic business projects will be published progressively.
 
 ### National University | 2025–2026
 
 MS Computer Science coursework, technical
 projects, research, and graduate capstone.
 
-Status: Portfolio under development.
+Status: Portfolio under active development. Selected technical projects, software development, research, and graduate capstone work will be published progressively.
 
 ## Upcoming Professional Development | 2027
 
